@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleObjCBSDFoundation C)
+project( MulleObjCBSDFoundation VERSION 0.29.1 LANGUAGES C)
 
 
 ### mulle-sde environment
